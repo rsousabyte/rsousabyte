@@ -12,13 +12,13 @@ Me chamo Rafael Galvão, tenho 19 anos. Atualmente, estou cursando Análise e De
             src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white"
         />
     </a>
-    <a href="mailto:rsousabr7@gmail.com">
-        <img 
-            alt="E-mail" 
-            title="Me envie um e-mail" 
-            src="https://custom-icon-badges.demolab.com/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-        />
-    </a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rsousabr7@gmail.com">
+    <img 
+        alt="E-mail" 
+        title="Me envie um e-mail" 
+        src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+    />
+</a>
     <a href="https://github.com/rsousabyte?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
