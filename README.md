@@ -51,15 +51,3 @@ Me chamo Rafael Galvão, tenho 19 anos. Atualmente, estou cursando Análise e De
 <img align="left" alt="Antigravity" title="Antigravity" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/antigravity-color.png" />
 <br clear="left" />
 
-### 📊 Estatísticas
-
-<p>
-
-  <img 
-    align="left" 
-    alt="Linguagens mais usadas" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsousabyte&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-</p>
-<br clear="left" />
